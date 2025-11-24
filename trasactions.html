@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Nikel - Transações</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand navbar-light bg-white">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+                <img src="./images/nikel-small-logo.png" alt="nickelpequenologo" class="image-fluid">
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+        <a href="index.html" class="back">Voltar</a>
+                </button>
+                </div>
+            </nav>
+
+    </header>
+
+    <div class="col d-flex mt-4 justify-content-end">
+                  <div class="text-center">
+                    <img src="./images/coins-small.png" alt="coinspequena">
+                  </div>
+                </div>
+
+
+    <div class="saldo">
+        <h2>Saldo Total:</h2>
+        <span id="saldoTotal">R$ 0,00</span>
+    </div>
+
+    <div class="lista" id="listaTransacoes"></div>
+
+    <div class="add">
+        <input id="descricao" placeholder="Descrição">
+        <input id="valor" type="number" placeholder="Valor">
+        <select id="tipo">
+            <option value="entrada">Entrada</option>
+            <option value="saida">Saída</option>
+        </select>
+        <button onclick="adicionarTransacao()">Adicionar</button>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
